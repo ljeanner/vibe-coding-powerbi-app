@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "powerbi": {
+      "command": "npx",
+      "args": ["-y", "@microsoft/powerbi-mcp-server@latest"],
+      "env": {
+        "POWERBI_CLIENT_ID": "${POWERBI_CLIENT_ID}",
+        "POWERBI_CLIENT_SECRET": "${POWERBI_CLIENT_SECRET}",
+        "POWERBI_TENANT_ID": "${POWERBI_TENANT_ID}"
+      }
+    }
+  }
+}
